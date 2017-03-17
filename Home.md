@@ -1,5 +1,5 @@
 ###  //----------------//
-###Welcome to the ZAAP wiki
+**Welcome to the ZAAP wiki**
 ###  //----------------//
 
 ***
