@@ -11,10 +11,15 @@ Control: Spawn player ship (Only works when you aren't controlling a ship)
 
 enter: (with console open: send chat message)
        (without console open: open console)
+
 W:Thrust
+
 S:Brake
+
 A:Turn left
+
 D:Turn right
+
 
 X: Dock with nearest station
 
